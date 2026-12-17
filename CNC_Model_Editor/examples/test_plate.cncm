@@ -1,0 +1,56 @@
+{
+ "stock": [
+  100,
+  60
+ ],
+ "params": {
+  "tool": 3,
+  "depth": 3,
+  "step": 0.5,
+  "feed": 300,
+  "plunge": 100,
+  "safe": 5,
+  "rpm": 1000
+ },
+ "shapes": [
+  {
+   "type": "rect",
+   "x": 10,
+   "y": 10,
+   "w": 80,
+   "h": 40,
+   "side": "outside"
+  },
+  {
+   "type": "hole",
+   "x": 18,
+   "y": 18,
+   "d": 5
+  },
+  {
+   "type": "hole",
+   "x": 18,
+   "y": 42,
+   "d": 5
+  },
+  {
+   "type": "hole",
+   "x": 82,
+   "y": 18,
+   "d": 5
+  },
+  {
+   "type": "hole",
+   "x": 82,
+   "y": 42,
+   "d": 5
+  },
+  {
+   "type": "circle",
+   "x": 50,
+   "y": 30,
+   "d": 20,
+   "side": "inside"
+  }
+ ]
+}
