@@ -167,6 +167,8 @@ def make_handler(state: ApiState):
                     self._send_json(200, {"ok": True})
                 elif self.path == "/job/stop":
                     job.stop()
+                    conn.feed_hold()  # estop: also halt what is already buffered in GRBL
+                    threading.Timer(0.25, conn.soft_reset).start()
                     self._send_json(200, {"ok": True})
                 else:
                     self._send_json(404, {"error": "not found"})

@@ -29,6 +29,7 @@ class Tool:
     flutes: int = 2
     kind: str = "end_mill"  # end_mill | ball_mill | v_bit | drill
     notes: str = ""
+    photo: str = ""  # path to a photo, relative to the app folder
 
     def label(self) -> str:
         return f"{self.name} (Ø{self.diameter:g} мм)"

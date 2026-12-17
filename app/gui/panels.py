@@ -417,6 +417,8 @@ class ConsolePanel(QGroupBox):
     def append(self, text: str, is_outgoing: bool) -> None:
         color = theme.ACCENT if is_outgoing else theme.FG
         prefix = "» " if is_outgoing else "  "
+        if self.log.maximumBlockCount() != 500:
+            self.log.setMaximumBlockCount(500)  # keep the console light
         self.log.appendHtml(f'<span style="color:{color}">{prefix}{_escape(text)}</span>')
 
     def set_enabled_for_mdi(self, enabled: bool) -> None:

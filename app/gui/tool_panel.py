@@ -14,7 +14,8 @@ class ToolPanel(QGroupBox):
 
     def __init__(self, parent=None) -> None:
         super().__init__("Фреза", parent)
-        self.use_chk = QCheckBox("Использовать библиотеку фрез (блокирует Z, пока фреза не выбрана)")
+        self.use_chk = QCheckBox("Библиотека фрез (защита Z)")
+        self.use_chk.setToolTip("Использовать библиотеку фрез: Z заблокирован, пока фреза не выбрана")
         self.use_chk.setChecked(True)
         self.use_chk.toggled.connect(self.use_library_toggled.emit)
 
@@ -22,6 +23,8 @@ class ToolPanel(QGroupBox):
         self.label = QLabel("Фреза не выбрана")
         self.select_btn = QPushButton("Выбрать фрезу…")
         self.select_btn.clicked.connect(self.select_clicked.emit)
+
+        self.label.setWordWrap(True)
 
         row = QHBoxLayout()
         row.addWidget(self.icon)

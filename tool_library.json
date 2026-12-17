@@ -1,0 +1,82 @@
+[
+  {
+    "name": "№1 Концевая ~2 мм, 2 пера (с шейкой)",
+    "diameter": 2.0,
+    "flutes": 2,
+    "kind": "end_mill",
+    "notes": "хвостовик 3.175; диаметр по фото ≈, уточнить штангенциркулем",
+    "photo": "tool_photos/tool_01.jpg"
+  },
+  {
+    "name": "№2 Сферическая 3.175 мм, R1.6",
+    "diameter": 3.175,
+    "flutes": 2,
+    "kind": "ball_mill",
+    "notes": "хвостовик 3.175; число перьев по фото, уточнить",
+    "photo": "tool_photos/tool_02.jpg"
+  },
+  {
+    "name": "№3 Заострённая спиральная (гравировальная)",
+    "diameter": 3.175,
+    "flutes": 2,
+    "kind": "v_bit",
+    "notes": "хвостовик 3.175; угол острия неизвестен, уточнить",
+    "photo": "tool_photos/tool_03.jpg"
+  },
+  {
+    "name": "№4 Концевая ~2.5 мм, 2 пера, короткая",
+    "diameter": 2.5,
+    "flutes": 2,
+    "kind": "end_mill",
+    "notes": "хвостовик 3.175; диаметр по фото ≈, уточнить",
+    "photo": "tool_photos/tool_04.jpg"
+  },
+  {
+    "name": "№5 Концевая ~1.5 мм, 2 пера (тонкая)",
+    "diameter": 1.5,
+    "flutes": 2,
+    "kind": "end_mill",
+    "notes": "хвостовик 3.175; диаметр по фото ≈ 1-1.5, уточнить",
+    "photo": "tool_photos/tool_05.jpg"
+  },
+  {
+    "name": "№6 Концевая ~2.5 мм, 2 пера, длинная",
+    "diameter": 2.5,
+    "flutes": 2,
+    "kind": "end_mill",
+    "notes": "хвостовик 3.175; рабочая часть ≈12 мм; диаметр по фото ≈, уточнить",
+    "photo": "tool_photos/tool_06.jpg"
+  },
+  {
+    "name": "№7 Кукуруза 3.175 мм, короткая",
+    "diameter": 3.175,
+    "flutes": 8,
+    "kind": "end_mill",
+    "notes": "рабочая часть ≈7 мм; текстолит, композит, пластик",
+    "photo": "tool_photos/tool_07.jpg"
+  },
+  {
+    "name": "№8 Кукуруза 3.175 мм, длинная",
+    "diameter": 3.175,
+    "flutes": 8,
+    "kind": "end_mill",
+    "notes": "рабочая часть ≈12 мм; текстолит, композит, пластик",
+    "photo": "tool_photos/tool_08.jpg"
+  },
+  {
+    "name": "№10 DJTOL концевая 6 мм, 2 пера",
+    "diameter": 6.0,
+    "flutes": 2,
+    "kind": "end_mill",
+    "notes": "6x15x6Dx50 2F HRC50, по алюминию; хвостовик 6 мм",
+    "photo": "tool_photos/tool_10.jpg"
+  },
+  {
+    "name": "№11 DJTOL концевая 4 мм, 2 пера",
+    "diameter": 4.0,
+    "flutes": 2,
+    "kind": "end_mill",
+    "notes": "4x10x4Dx50 2F HRC50, по алюминию; хвостовик 4 мм",
+    "photo": "tool_photos/tool_11.jpg"
+  }
+]
